@@ -1,0 +1,6 @@
+{
+  "name": "NeighbourKart",
+  "description": "An AI-powered hyperlocal marketplace connecting verified neighbors within a 2-5 km radius to buy, sell, rent, borrow, exchange, donate, and share products and services safely.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

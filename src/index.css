@@ -1,0 +1,212 @@
+@import "tailwindcss";
+@import "./styles/design-tokens.css";
+@import "./styles/glass.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-primary: #3B82F6;
+  --color-secondary: #10B981;
+  --color-accent: #F59E0B;
+  --color-danger: #EF4444;
+  --color-success: #22C55E;
+  --color-dark: #0F172A;
+  --color-background-slate: #020617;
+
+  --radius-20px: 20px;
+}
+
+/* Custom Scrollbar for Sophisticated Dark */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.7) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+.glass-panel-dark {
+  background: rgba(8, 12, 28, 0.85) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Base Body Styling */
+body {
+  background-color: #020617 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Global Overrides for Sophisticated Dark Theme */
+
+/* Background replacements */
+div.bg-slate-50,
+section.bg-slate-50,
+main.bg-slate-50,
+div.bg-background-slate,
+div.bg-slate-100\/50 {
+  background-color: #020617 !important;
+}
+
+div.bg-white,
+form.bg-white,
+section.bg-white,
+header.bg-white {
+  background-color: #0f172a !important;
+}
+
+div.bg-slate-100,
+button.bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+/* Border replacements */
+.border,
+.border-t,
+.border-b,
+.border-l,
+.border-r,
+.border-slate-200,
+.border-slate-100,
+.border-slate-200\/80,
+.border-slate-200\/60,
+.border-slate-100\/60 {
+  border-color: #1e293b !important;
+}
+
+/* Text color replacements to guarantee excellent contrast in Sophisticated Dark */
+.text-slate-900,
+h1.text-slate-900,
+h2.text-slate-900,
+h3.text-slate-900,
+h4.text-slate-900 {
+  color: #f8fafc !important;
+}
+
+.text-slate-800,
+h1.text-slate-800,
+h2.text-slate-800,
+h3.text-slate-800,
+h4.text-slate-800,
+span.text-slate-800,
+label.text-slate-800 {
+  color: #f1f5f9 !important;
+}
+
+.text-slate-700,
+span.text-slate-700,
+p.text-slate-700,
+label.text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+.text-slate-600,
+p.text-slate-600,
+span.text-slate-600,
+div.text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+.text-slate-500,
+p.text-slate-500,
+span.text-slate-500,
+div.text-slate-500 {
+  color: #64748b !important;
+}
+
+.text-slate-400 {
+  color: #475569 !important;
+}
+
+/* Cards & Panels Glow Effect */
+.bg-white.rounded-20px,
+.bg-white.rounded-2xl {
+  background-color: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Forms styling */
+input,
+select,
+textarea {
+  background-color: #0b0f19 !important;
+  color: #f8fafc !important;
+  border: 1px solid #1e293b !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #3b82f6 !important;
+  background-color: #020617 !important;
+  outline: none !important;
+}
+
+/* Badges / Pill elements */
+.bg-blue-50,
+.bg-blue-50\/40 {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  color: #60a5fa !important;
+}
+
+.bg-amber-50,
+.bg-amber-50\/40 {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  color: #fbbf24 !important;
+}
+
+.bg-emerald-50,
+.bg-emerald-50\/40 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+  color: #34d399 !important;
+}
+
+.bg-indigo-50,
+.bg-indigo-50\/40 {
+  background-color: rgba(79, 70, 229, 0.1) !important;
+  color: #818cf8 !important;
+}
+
+/* Modal and Drawers background dark mapping */
+.fixed.inset-0.z-50.bg-slate-900\/60,
+.fixed.inset-0.z-50.bg-slate-900\/40 {
+  background-color: rgba(2, 6, 23, 0.7) !important;
+}
+
+/* Secondary Buttons */
+button.bg-slate-50,
+button.bg-slate-100 {
+  background-color: #1e293b !important;
+  color: #cbd5e1 !important;
+  border-color: #334155 !important;
+}
+
+button.bg-slate-50:hover,
+button.bg-slate-100:hover {
+  background-color: #334155 !important;
+  color: #f1f5f9 !important;
+}

@@ -1,0 +1,105 @@
+/* Design tokens for NeighbourKart - CSS variables
+   - Colors
+   - Spacing
+   - Radius
+   - Shadows
+   - Typography sizes
+*/
+
+:root {
+  /* Colors */
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  --color-secondary: #10B981;
+  --color-accent: #F59E0B;
+  --color-danger: #EF4444;
+  --color-success: #22C55E;
+  --color-purple: #8B5CF6;
+
+  --color-background: #020617;
+  --color-surface: #0F172A;
+  --color-sidebar: #111827;
+  --color-navbar: rgba(15, 23, 42, 0.75);
+  --color-card: rgba(17, 24, 39, 0.80);
+  --color-glass: rgba(255, 255, 255, 0.06);
+
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-hover-border: rgba(59, 130, 246, 0.40);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(90deg, var(--color-primary), #6366F1);
+  --gradient-success: linear-gradient(90deg, #10B981, #059669);
+  --gradient-ai: linear-gradient(90deg, #3B82F6, #7C3AED);
+  --gradient-warning: linear-gradient(90deg, #F59E0B, #FCD34D);
+
+  /* Spacing (8pt grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Radius */
+  --radius-button: 16px;
+  --radius-card: 24px;
+  --radius-sidebar: 24px;
+  --radius-dialog: 28px;
+  --radius-input: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows (soft, modern) */
+  --shadow-xs: 0 1px 2px rgba(2, 6, 23, 0.6);
+  --shadow-sm: 0 6px 12px rgba(2, 6, 23, 0.5);
+  --shadow-md: 0 10px 30px rgba(2, 6, 23, 0.5);
+  --shadow-lg: 0 20px 40px rgba(2, 6, 23, 0.55);
+  --shadow-floating: 0 30px 70px rgba(2, 6, 23, 0.6);
+  --shadow-blue-glow: 0 10px 30px rgba(59, 130, 246, 0.12);
+  --shadow-green-glow: 0 10px 30px rgba(16, 185, 129, 0.12);
+
+  /* Typography tokens */
+  --font-primary: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --font-heading: 'Poppins', var(--font-primary);
+  --font-numbers: 'Space Grotesk', ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;
+
+  --display-xl-size: 48px;
+  --display-lg-size: 40px;
+  --h1-size: 32px;
+  --h2-size: 24px;
+  --h3-size: 20px;
+  --h4-size: 18px;
+  --h5-size: 16px;
+
+  --body-large: 18px;
+  --body-size: 14px;
+  --body-small: 12px;
+  --caption-size: 11px;
+  --button-size: 14px;
+
+  /* Line heights */
+  --leading-tight: 1.05;
+  --leading-snug: 1.15;
+  --leading-normal: 1.4;
+  --leading-relaxed: 1.6;
+}
+
+/* Utility: prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
