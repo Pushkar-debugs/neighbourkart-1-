@@ -277,20 +277,27 @@ app.post("/api/send-email", async (req, res) => {
     if (!SEND_EMAIL_API_ENDPOINT) {
       return res.status(500).json({ error: "Send email API endpoint is not configured." });
     }
-
-    const response = await fetch(SEND_EMAIL_API_ENDPOINT, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Authorization: `Bearer ${SEND_EMAIL_API_KEY}`,
-      },
-      body: JSON.stringify({
-        from: fromEmail,
-        to: toEmail,
-        subject,
-        text: message,
-      }),
-    });
+console.log("Endpoint:", SEND_EMAIL_API_ENDPOINT);
+console.log("API Key exists:", !!SEND_EMAIL_API_KEY);
+  const response = await fetch("https://api.resend.com/emails", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    Authorization: `Bearer ${SEND_EMAIL_API_KEY}`,
+  },
+  body: JSON.stringify({
+    from: "NeighbourKart <onboarding@resend.dev>", // Change this after verifying your own domain
+    to: [toEmail], // Resend expects an array
+    subject: subject,
+    html: `
+      <div style="font-family:Arial,sans-serif;">
+        <p><strong>From:</strong> ${fromEmail}</p>
+        <hr/>
+        <p>${message}</p>
+      </div>
+    `,
+  }),
+});
 
     const payload = await response.text();
     if (!response.ok) {
